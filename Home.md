@@ -1,0 +1,27 @@
+# Welcome to the MARRSS wiki!,
+
+
+![](https://github.com/1manprojects/marrss/raw/master/logo.png?raw=true)
+
+## Table of Content (currently still under work)
+* Overview
+* Main Application
+* Orbit Calculations
+* Contact Windows
+* Scheduling Algorithms
+  * EFT-Greedy
+  * Greedy
+  * Hill-Climber
+  * Genetic
+* Objective Funktion
+* Settings
+
+## Code Dokumentation (currently still under work)
+* Main class
+* Scheduler
+  * Adding a new Scheduler
+* Objective function
+  * Adding a new objective function
+
+
+## Upcoming and planned features
