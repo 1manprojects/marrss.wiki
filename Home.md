@@ -24,4 +24,11 @@
   * Adding a new objective function
 
 
-## Upcoming and planned features
+## Upcoming and planned features (No Time Frame)
+* Wiki
+  * Expanding the Wiki
+* Software
+  * Scenario Creator (create custom scenarios and save them)
+  * Expanding the Objective Funktion to Include
+   * Data up/downlink
+  * Performance optimisation
