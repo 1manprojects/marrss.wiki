@@ -20,6 +20,8 @@ Calculated schedules can be saved and previously saved ones can be loaded into t
 To add a satellite select add satellite on the left of the main window or in the menu at the top. Satellites can be added into the database by different ways.
 ### Import file
 The fastes and easiest way is to provide a txt-file containing the TLE information (Two-Line Element) of each satellite. An example can be seen below.
+
+TLE-Example
 ```
 AAAAAAAAAAAAAAAAAAAAAAAA
 1 NNNNNU NNNNNAAA NNNNN.NNNNNNNN +.NNNNNNNN +NNNNN-N +NNNNN-N N NNNNN
@@ -34,6 +36,8 @@ TLE information can be imported online if the NORAD ID of each satellite is know
 ## Adding a Groundstation
 Ground Stations can be added in a simalar fashion as the satellites. Either by manual input of each station or providing a txt-file with multiple ground stations.
 StationName Latitude Longitude Height (in meters above see Level)
+
+Example of Stations txt-file:
 ```
 Station1 50.4886846 15.56843 1523
 ```
