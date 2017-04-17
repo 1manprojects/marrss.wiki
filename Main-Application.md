@@ -34,8 +34,7 @@ TLE information can be imported online if the NORAD ID of each satellite is know
 
 ***
 ## Adding a Groundstation
-Ground Stations can be added in a simalar fashion as the satellites. Either by manual input of each station or providing a txt-file with multiple ground stations.
-StationName Latitude Longitude Height (in meters above see Level)
+Ground Stations can be added in a similar fashion as the satellites. Either by manual input of each station or providing a txt-file with multiple ground stations. StationName Latitude Longitude Height (in meters above see Level)
 
 Example of Stations txt-file:
 ```
