@@ -6,13 +6,14 @@
 ## Table of Content (currently still under work)
 * Overview
 * [Main Application](https://github.com/1manprojects/marrss/wiki/Main-Application)
-* [Orbits and Contact Windows](https://github.com/1manprojects/marrss/wiki/_new)
-* [Scheduling Algorithms](https://github.com/1manprojects/marrss/wiki/_new)
+* [Orbits and Contact Windows](https://github.com/1manprojects/marrss/wiki/Orbits-%C2%A7-Contact-Windows)
+* [Scenarios](https://github.com/1manprojects/marrss/wiki/Scenarios)
+* [Scheduling Algorithms](https://github.com/1manprojects/marrss/wiki/Scheduling-Algorithms)
   * EFT-Greedy
   * Greedy
   * Hill-Climber
   * Genetic
-* [Objective Functions](https://github.com/1manprojects/marrss/wiki/_new)
+* [Objective Functions](https://github.com/1manprojects/marrss/wiki/Objective-Funktions)
 * Results
 * Settings
 
