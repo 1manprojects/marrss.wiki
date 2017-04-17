@@ -5,7 +5,7 @@
 
 ## Table of Content (currently still under work)
 * Overview
-* Main Application
+* [Main Application](https://github.com/1manprojects/marrss/wiki/Main-Application)
 * Orbit Calculations
 * Contact Windows
 * Scheduling Algorithms
