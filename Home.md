@@ -13,6 +13,7 @@
   * Hill-Climber
   * Genetic
 * [Objective Functions](https://github.com/1manprojects/marrss/wiki/_new)
+* Results
 * Settings
 
 ## Code Dokumentation (currently still under work)
