@@ -6,8 +6,7 @@
 ## Table of Content (currently still under work)
 * Overview
 * [Main Application](https://github.com/1manprojects/marrss/wiki/Main-Application)
-* Orbit Calculations
-* Contact Windows
+* [Orbits and Contact Windows](https://github.com/1manprojects/marrss/wiki/_new)
 * [Scheduling Algorithms](https://github.com/1manprojects/marrss/wiki/_new)
   * EFT-Greedy
   * Greedy
