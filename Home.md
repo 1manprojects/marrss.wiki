@@ -13,7 +13,7 @@
   * Greedy
   * Hill-Climber
   * Genetic
-* Objective Funktion
+* [Objective Functions](https://github.com/1manprojects/marrss/wiki/_new)
 * Settings
 
 ## Code Dokumentation (currently still under work)
