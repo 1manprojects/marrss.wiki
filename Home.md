@@ -31,5 +31,7 @@
 * Software
   * Scenario Creator (create custom scenarios and save them)
   * Expanding the Objective Funktion to Include
-   * Data up/downlink
+    * Data up/downlink (schedule for max Data throughput)
+    * efficency between station and satellite
+  * Expand Database to include mor information
   * Performance optimisation
