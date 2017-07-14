@@ -29,9 +29,11 @@
 * Wiki
   * Expanding the Wiki
 * Software
-  * Scenario Creator (create custom scenarios and save them)
+  * Scenario Creator (create custom scenarios and save and load them)
+  * Simulate data generation of satellites
   * Expanding the Objective Funktion to Include
+    * schedule based on used onboard storage
     * Data up/downlink (schedule for max Data throughput)
     * efficency between station and satellite
-  * Expand Database to include mor information
+  * Expand Database to include more information
   * Performance optimisation
